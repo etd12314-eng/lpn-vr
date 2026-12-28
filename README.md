@@ -112,6 +112,8 @@ src/util.js             tüp geometrisi, prosedürel dokular, doku shader'ı (de
 src/ui.js, audio.js     VR panelleri / HTML HUD, sentetik sesler
 tests/autoplay.js       tüm ameliyatı masaüstü giriş yoluyla otomatik oynatan test
 ```
+Web kodu için bağımlılıksız birim testlerini `npm test` ile çalıştırabilirsiniz.
+
 Test: masaüstü modunda konsola `await (await import('/tests/autoplay.js')).autoplay()` yazın;
 11 adımın tamamlandığını ve raporu döndürür.
 
