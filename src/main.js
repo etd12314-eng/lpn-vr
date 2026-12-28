@@ -8,6 +8,7 @@ import { Procedure } from './sim.js';
 import { UI } from './ui.js';
 import { Audio } from './audio.js';
 import { V, inHole, clamp } from './util.js';
+import { renderPixelRatio } from './performance.js';
 
 const LAYER_LAP = 5, LAYER_OR = 6;
 const app = window.app = {
@@ -17,7 +18,7 @@ const app = window.app = {
 
 // ------------------------------------------------------------------ renderer / sahne
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
+renderer.setPixelRatio(renderPixelRatio(window.devicePixelRatio));
 renderer.setSize(innerWidth, innerHeight);
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
